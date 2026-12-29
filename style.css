@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 16px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  text-align: center;                  /* 가운데 정렬 */
+  font-family: "Malgun Gothic", sans-serif;
+  color: white;
+  background: linear-gradient(#1b2a4a, #4a6fa5);  /* 밤하늘 색 */
+}
+h1 { margin: 4px; font-size: 40px; text-shadow: 0 4px #0b1530; }
+p  { margin: 4px; }
+.bar {
+  display: flex;                       /* 옆으로 나란히 */
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin: 12px;
+  font-size: 22px;
+}
+b { color: #ffd43b; }                  /* 숫자 색 */
+button {
+  font-size: 20px;
+  padding: 8px 22px;
+  border: none;
+  border-radius: 30px;                 /* 둥근 버튼 */
+  background: #ff6b6b;
+  color: white;
+  cursor: pointer;
+}
+button:hover { transform: scale(1.1); } /* 올리면 커짐 */
+canvas {
+  width: 100%;
+  max-width: 800px;
+  border: 6px solid white;
+  border-radius: 20px;
+  touch-action: none;                  /* 휴대폰에서 끌기 */
+}
